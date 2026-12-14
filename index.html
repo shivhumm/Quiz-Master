@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuizMaster</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz">
+        <h1>QuizMaster</h1>
+
+        <h2>Q1. What is the capital of India?</h2>
+        <button onclick="checkAnswer('Mumbai', 1, this)">Mumbai</button>
+        <button onclick="checkAnswer('Delhi', 1, this)">Delhi</button>
+        <button onclick="checkAnswer('Pune', 1, this)">Pune</button>
+        <button onclick="checkAnswer('Chennai', 1, this)">Chennai</button>
+
+        <h2>Q2. Which planet is known as the Red Planet?</h2>
+        <button onclick="checkAnswer('Earth', 2, this)">Earth</button>
+        <button onclick="checkAnswer('Venus', 2, this)">Venus</button>
+        <button onclick="checkAnswer('Mars', 2, this)">Mars</button>
+        <button onclick="checkAnswer('Jupiter', 2, this)">Jupiter</button>
+
+        <h2>Q3. What is 5 × 6?</h2>
+        <button onclick="checkAnswer('25', 3, this)">25</button>
+        <button onclick="checkAnswer('30', 3, this)">30</button>
+        <button onclick="checkAnswer('35', 3, this)">35</button>
+        <button onclick="checkAnswer('40', 3, this)">40</button>
+
+        <h2>Q4. Which language is used to structure web pages?</h2>
+        <button onclick="checkAnswer('Python', 4, this)">Python</button>
+        <button onclick="checkAnswer('Java', 4, this)">Java</button>
+        <button onclick="checkAnswer('HTML', 4, this)">HTML</button>
+        <button onclick="checkAnswer('C++', 4, this)">C++</button>
+
+        <p id="result"></p>
+        <button class="submit-btn" onclick="submitQuiz()">Submit Quiz</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
